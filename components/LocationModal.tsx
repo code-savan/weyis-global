@@ -9,7 +9,7 @@ interface LocationModalProps {
 const LocationModal: React.FC<LocationModalProps> = ({ onSelect }) => {
   return (
     <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/60 backdrop-blur-sm p-4">
-      <div className="bg-white rounded-3xl shadow-2xl max-w-md w-full p-8 text-center animate-in zoom-in-95 duration-300">
+      <div className="bg-white rounded-3xl shadow-2xl max-w-md w-full p-8 text-center animate-zoom-in">
         <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
           <i className="fa-solid fa-location-dot text-green-600 text-3xl"></i>
         </div>

@@ -12,31 +12,39 @@
     <meta name="keywords" content="Aloe Vera Gel Nigeria, Forever Living Products Lagos, Clean 9 C9 Nigeria, Weight loss detox Nigeria, Weyis Flourish Global, Wellness brand Nigeria, Natural health supplements" />
     <meta name="author" content="Weyis Flourish Global" />
 
-    <!-- Open Graph / Facebook / WhatsApp -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://weyisflourishglobal.com/" />
-    <meta property="og:title" content="Weyis Flourish Global | Premium Aloe Vera Wellness" />
-    <meta property="og:description" content="Premium natural wellness solutions. Start your 9-day glow-up journey with C9 and Aloe Vera." />
-    <meta property="og:image" content="https://i.postimg.cc/901Sgjvd/IMG-20250720-WA0042.jpg" />
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://weyisflourishglobal.com/" />
-    <meta property="twitter:title" content="Weyis Flourish Global | Premium Aloe Vera Wellness" />
-    <meta property="twitter:description" content="Premium natural wellness solutions. Start your 9-day glow-up journey with C9 and Aloe Vera." />
-    <meta property="twitter:image" content="https://i.postimg.cc/901Sgjvd/IMG-20250720-WA0042.jpg" />
-
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <style>
       body {
         font-family: 'Inter', sans-serif;
+        margin: 0;
+        padding: 0;
       }
       .font-serif {
         font-family: 'Playfair Display', serif;
       }
-      /* Custom scrollbar for better UX */
+      
+      /* Animation Definitions */
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      
+      @keyframes zoomIn {
+        from { opacity: 0; transform: scale(0.95); }
+        to { opacity: 1; transform: scale(1); }
+      }
+
+      .animate-fade-in {
+        animation: fadeIn 0.7s ease-out forwards;
+      }
+      
+      .animate-zoom-in {
+        animation: zoomIn 0.3s ease-out forwards;
+      }
+
+      /* Custom scrollbar */
       ::-webkit-scrollbar {
         width: 8px;
       }
@@ -52,17 +60,20 @@
       }
     </style>
     <script type="importmap">
-    {
-      "imports": {
-        "react/": "https://esm.sh/react@^19.2.4/",
-        "react": "https://esm.sh/react@^19.2.4",
-        "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
-        "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0"
-      }
-    }
-    </script>
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "react-router-dom": "https://esm.sh/react-router-dom@7.1.0?deps=react@19.0.0,react-dom@19.0.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
   </head>
   <body class="bg-white text-gray-900 overflow-x-hidden">
     <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
   </body>
 </html>

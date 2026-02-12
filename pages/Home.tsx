@@ -13,7 +13,7 @@ const Home: React.FC<HomeProps> = ({ location }) => {
   const featuredProducts = PRODUCTS.slice(0, 3);
 
   return (
-    <div className="animate-in fade-in duration-700">
+    <div className="animate-fade-in">
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center bg-white pt-20 overflow-hidden">
         <div className="absolute top-0 right-0 w-1/3 h-full bg-green-50 rounded-l-[10rem] -z-0"></div>
@@ -66,9 +66,9 @@ const Home: React.FC<HomeProps> = ({ location }) => {
             </div>
           </div>
 
-          <div className="relative group perspective-1000">
+          <div className="relative group">
              {/* Product Hero Badge */}
-             <div className="absolute -top-10 -left-10 z-20 bg-white p-8 rounded-[2rem] shadow-2xl border border-green-100 max-w-[240px] animate-bounce-slow">
+             <div className="absolute -top-10 -left-10 z-20 bg-white p-8 rounded-[2rem] shadow-2xl border border-green-100 max-w-[240px]">
                 <p className="text-green-600 font-black text-sm uppercase tracking-tighter mb-2">Limited Stock</p>
                 <h4 className="text-2xl font-serif font-bold text-gray-900">Only 9 C9 Packs left in Lagos</h4>
                 <div className="w-full bg-gray-100 h-2 mt-4 rounded-full overflow-hidden">

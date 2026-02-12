@@ -85,21 +85,30 @@ export const TESTIMONIALS = [
   { name: 'Blessing W.', text: 'Joined the Glow Up group and the support was incredible. The meal plan is so easy to follow.', role: 'Working Mom' },
 ];
 
+/** Fix: Added BLOG_POSTS constant as it was imported but missing */
 export const BLOG_POSTS: BlogPost[] = [
   {
     id: '1',
-    title: 'The Power of Aloe Vera in Your Daily Routine',
-    excerpt: 'Discover why aloe vera is the cornerstone of modern wellness and how to incorporate it.',
-    date: 'Oct 12, 2024',
-    image: 'https://picsum.photos/seed/blog1/800/400',
-    category: 'Education'
+    title: 'The Power of Stabilized Aloe Vera',
+    excerpt: 'Discover why Forever Living uses a patented stabilization process to ensure your aloe gel stays as fresh as the day it was harvested.',
+    date: 'July 15, 2024',
+    image: 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&q=80&w=800',
+    category: 'Wellness'
   },
   {
     id: '2',
-    title: '5 Tips for Better Digestive Health',
-    excerpt: 'Simple habits that can transform your gut health and overall energy levels.',
-    date: 'Oct 15, 2024',
-    image: 'https://picsum.photos/seed/blog2/800/400',
-    category: 'Health Tips'
+    title: 'Metabolism Reset: The C9 Guide',
+    excerpt: 'Everything you need to know about the 9-day detox program that is helping Nigerians regain their energy and focus.',
+    date: 'June 28, 2024',
+    image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=80&w=800',
+    category: 'Detox'
+  },
+  {
+    id: '3',
+    title: 'Natural Glow: Aloe Skincare Tips',
+    excerpt: 'How to transition to a more natural, aloe-based skincare routine for that radiant, healthy look without harsh chemicals.',
+    date: 'June 10, 2024',
+    image: 'https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&q=80&w=800',
+    category: 'Skincare'
   }
 ];
