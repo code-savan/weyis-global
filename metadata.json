@@ -1,0 +1,7 @@
+{
+  "name": "Weyis Flourish Global",
+  "description": "A premium wellness brand platform promoting natural health solutions with a focus on Aloe Vera and Forever Living products.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
